@@ -1,0 +1,13 @@
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;height:64px;display:flex;align-items:center;gap:24px;padding:0 24px;background:rgba(7,17,31,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
+.logo{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--ac);color:var(--ac);font-weight:700;box-shadow:var(--glow)}
+.nav nav{display:flex;gap:6px;margin:0 auto}
+.nl{position:relative;padding:8px 14px;color:var(--tx2);font-size:.9rem;transition:.25s}
+.nl::after{content:'';position:absolute;left:14px;right:14px;bottom:2px;height:2px;background:var(--ac);transform:scaleX(0);transition:.3s;box-shadow:var(--glow)}
+.nl:hover,.nl.active{color:var(--tx)}.nl:hover::after,.nl.active::after{transform:scaleX(1)}
+.status{display:flex;align-items:center;gap:8px;font:.7rem 'IBM Plex Mono',monospace;color:var(--ac);text-transform:uppercase}
+.status b{width:8px;height:8px;border-radius:50%;background:#2dff9a;box-shadow:0 0 8px #2dff9a;animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.3}}
+.burger{display:none}
+@media(max-width:860px){.burger{display:grid;margin-left:auto}.status{display:none}
+.nav nav{position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);border-bottom:1px solid var(--bd);padding:10px 24px;max-height:0;overflow:hidden;padding-block:0;transition:.3s;margin:0}
+.nav nav.open{max-height:360px;padding-block:12px}}

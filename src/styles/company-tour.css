@@ -1,0 +1,11 @@
+.gallery-controls{display:flex;justify-content:flex-end;gap:8px;margin:-12px 0 14px}
+.timeline{display:flex;gap:18px;overflow-x:auto;padding:2px 2px 14px;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--ac) rgba(0,217,255,.1)}
+.tl-item{position:relative;flex:0 0 min(340px,85vw);scroll-snap-align:start}
+.tour{height:100%;padding:18px}.thead{display:flex;align-items:center;margin-bottom:12px}
+.thead h3{color:var(--ac);margin-bottom:4px}
+.tour p{color:var(--tx2)}.tour .mono{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.gallery{margin:14px 0 0}
+.gallery button{display:block;width:100%;background:none;border:1px solid var(--bd);padding:1px;overflow:hidden;transition:.3s}
+.gallery img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.gallery button:hover{border-color:var(--ac);transform:scale(1.01)}
+@media(prefers-reduced-motion:reduce){.timeline{scroll-behavior:auto}}
